@@ -4,13 +4,7 @@
 
 ## 取用最新版本
 
-私有仓库需要 GitHub 读取权限。已授权的 GitHub CLI 可直接下载最新的 JSON 文件。
-
-```bash
-gh api -H 'Accept: application/vnd.github.raw+json' \
-  repos/ZikQ-Shmily/speedtaier-ios/contents/serverlist_decrypted.json \
-  > serverlist_decrypted.json
-```
+[下载最新节点库（JSON）](https://raw.githubusercontent.com/ZikQ-Shmily/speedtaier-ios/main/serverlist_decrypted.json)，无需登录 GitHub。需要固定某次更新时，可从[文件历史](https://github.com/ZikQ-Shmily/speedtaier-ios/commits/main/serverlist_decrypted.json)选择对应版本。
 
 每条记录保留六个字符串字段。名称为 `name`，地址和端口为 `ip`、`port`，省份、城市和运营商为 `p`、`c`、`o`。
 
